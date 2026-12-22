@@ -44,6 +44,9 @@ jobs:
       - name: Build packages
         run: pnpm run build
 
+      - name: Run package smoke test
+        run: pnpm run test:smoke
+
   e2e:
     name: Playwright E2E Tests
     runs-on: ubuntu-latest
