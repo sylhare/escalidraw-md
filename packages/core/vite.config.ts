@@ -7,19 +7,11 @@ export default defineConfig({
     dts({
       entryRoot: 'src',
       include: ['src'],
-      beforeWriteFile: (filePath, content) => {
-        if (filePath.endsWith('renderer.d.ts')) {
-          return {
-            filePath: filePath.replace('renderer.d.ts', 'index.d.ts'),
-            content,
-          };
-        }
-      },
     }),
   ],
   build: {
     lib: {
-      entry: resolve(__dirname, 'src/renderer.ts'),
+      entry: resolve(__dirname, 'src/index.ts'),
       name: 'EscalidrawCore',
       formats: ['es', 'cjs'],
       fileName: (format) => (format === 'es' ? 'index.js' : 'index.cjs'),
@@ -30,6 +22,9 @@ export default defineConfig({
         '@excalidraw/utils',
         /^node:.*/,
       ],
+      output: {
+        exports: 'named',
+      },
     },
   },
 });

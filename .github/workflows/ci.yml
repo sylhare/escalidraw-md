@@ -41,6 +41,9 @@ jobs:
       - name: Run unit tests
         run: pnpm run test
 
+      - name: Build packages
+        run: pnpm run build
+
   e2e:
     name: Playwright E2E Tests
     runs-on: ubuntu-latest
@@ -61,6 +64,9 @@ jobs:
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
+
+      - name: Build packages and docs site
+        run: pnpm run build
 
       - name: Install Playwright browsers
         run: pnpm exec playwright install --with-deps

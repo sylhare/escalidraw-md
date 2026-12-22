@@ -1,6 +1,6 @@
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-import { remarkEscalidraw } from '../../packages/core/src/remark.js';
+import { remarkEscalidraw } from '@escalidraw-md/core';
 
 const config: Config = {
   title: 'Escalidraw Markdown for Docusaurus',
