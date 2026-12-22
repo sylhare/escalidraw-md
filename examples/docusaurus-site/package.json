@@ -1,6 +1,6 @@
 {
   "name": "docusaurus-site",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "build": "docusaurus build",
@@ -12,8 +12,8 @@
     "@docusaurus/core": "^3.10.2",
     "@docusaurus/preset-classic": "^3.10.2",
     "@mdx-js/react": "^3.1.1",
-    "@sylhare/docusaurus-plugin-escalidraw": "workspace:*",
-    "@sylhare/escalidraw-core": "workspace:*",
+    "@sylhare/docusaurus-plugin-escalidraw": "^1.0.0",
+    "@sylhare/escalidraw-core": "^1.0.0",
     "clsx": "^2.1.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"

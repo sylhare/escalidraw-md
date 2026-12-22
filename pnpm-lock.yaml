@@ -39,10 +39,10 @@ importers:
         specifier: ^3.1.1
         version: 3.1.1(@types/react@18.3.33)(react@18.3.1)
       '@sylhare/docusaurus-plugin-escalidraw':
-        specifier: workspace:*
+        specifier: ^1.0.0
         version: link:../../packages/docusaurus-plugin
       '@sylhare/escalidraw-core':
-        specifier: workspace:*
+        specifier: ^1.0.0
         version: link:../../packages/core
       clsx:
         specifier: ^2.1.1

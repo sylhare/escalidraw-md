@@ -1,10 +1,10 @@
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-import { remarkEscalidraw } from '@sylhare/escalidraw-core';
+import { remarkEscalidraw } from '@sylhare/docusaurus-plugin-escalidraw';
 
 const config: Config = {
   title: 'Escalidraw Markdown for Docusaurus',
-  tagline: 'Compile Excalidraw diagrams to static, accessible SVGs at build time',
+  tagline: 'Compile Excalidraw diagrams to static SVGs at build time',
   url: 'https://sylhare.github.io',
   baseUrl: '/escalidraw-md/',
   onBrokenLinks: 'throw',
