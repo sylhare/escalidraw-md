@@ -3,8 +3,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 import { remarkEscalidraw } from '../../packages/core/src/remark.js';
 
 const config: Config = {
-  title: 'Escalidraw Demo',
-  tagline: 'Markdown with Excalidraw diagrams',
+  title: 'Escalidraw Markdown for Docusaurus',
+  tagline: 'Compile Excalidraw diagrams to static, accessible SVGs at build time',
   url: 'https://escalidraw-md.example.com',
   baseUrl: '/',
   onBrokenLinks: 'throw',
@@ -32,13 +32,28 @@ const config: Config = {
 
   themeConfig: {
     navbar: {
-      title: 'Escalidraw Demo',
+      title: 'Escalidraw Markdown for Docusaurus',
       items: [
         {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
           label: 'Docs',
+        },
+        {
+          to: '/docs/intro',
+          label: 'Getting Started',
+          position: 'left',
+        },
+        {
+          to: '/docs/usage',
+          label: 'Guides',
+          position: 'left',
+        },
+        {
+          href: 'https://github.com/sylhare/escalidraw-md',
+          label: 'GitHub',
+          position: 'right',
         },
       ],
     },

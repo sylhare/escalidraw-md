@@ -2,11 +2,15 @@ import type { SidebarsConfig } from '@docusaurus/plugin-content-docs';
 
 const sidebars: SidebarsConfig = {
   tutorialSidebar: [
-    'intro',
     {
       type: 'category',
-      label: 'Diagrams',
-      items: ['diagrams/file-import'],
+      label: 'Getting Started',
+      items: ['intro', 'installation', 'configuration'],
+    },
+    {
+      type: 'category',
+      label: 'Guides',
+      items: ['usage', 'diagrams/file-import'],
     },
   ],
 };
