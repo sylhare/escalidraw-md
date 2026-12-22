@@ -1,39 +1,29 @@
 # Installation
 
-Install `docusaurus-plugin-escalidraw` and its core compilation engine `@escalidraw-md/core` as development dependencies in your Docusaurus project.
+Install `@sylhare/docusaurus-plugin-escalidraw` as a development dependency.
 
-## Package Manager Commands
+## Registry Configuration
 
-Choose your preferred package manager:
+The package is published to GitHub Packages. Configure the `@sylhare` scope in `.npmrc`:
 
-### pnpm
-
-```bash
-pnpm add -D docusaurus-plugin-escalidraw @escalidraw-md/core
+```ini
+@sylhare:registry=https://npm.pkg.github.com
 ```
 
-### npm
+## Install Command
 
 ```bash
-npm install -D docusaurus-plugin-escalidraw @escalidraw-md/core
+# pnpm
+pnpm add -D @sylhare/docusaurus-plugin-escalidraw
+
+# npm
+npm install -D @sylhare/docusaurus-plugin-escalidraw
+
+# yarn
+yarn add -D @sylhare/docusaurus-plugin-escalidraw
 ```
-
-### yarn
-
-```bash
-yarn add -D docusaurus-plugin-escalidraw @escalidraw-md/core
-```
-
-## Packages
-
-- **`docusaurus-plugin-escalidraw`**: Docusaurus plugin that injects container CSS and re-exports the `remarkEscalidraw` Markdown AST transformer.
-- **`@escalidraw-md/core`**: Core Excalidraw parser, RoughJS SVG generator, and file resolver.
 
 ## Prerequisites
 
-- **Node.js**: Version 18.0.0 or higher.
-- **Docusaurus**: Version 3.x (preset classic).
-
-## Next Steps
-
-Once installed, proceed to [Configuration](./configuration.md) to register the plugin and Remark transformer in `docusaurus.config.ts`.
+- Node.js >= 18
+- Docusaurus v3 (`@docusaurus/preset-classic`)

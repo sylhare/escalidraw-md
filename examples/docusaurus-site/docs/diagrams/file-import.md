@@ -1,6 +1,6 @@
 # File Import
 
-This page demonstrates referencing an external `.excalidraw` file using a JSON file directive.
+Diagram imported from `./architecture.excalidraw`:
 
 ```escalidraw
 {"file": "./architecture.excalidraw"}

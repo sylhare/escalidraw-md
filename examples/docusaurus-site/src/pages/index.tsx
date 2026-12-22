@@ -10,34 +10,29 @@ interface FeatureCardProps {
 
 const features: FeatureCardProps[] = [
   {
-    title: 'Build-Time Compilation',
+    title: 'Build-Time Rendering',
     description:
-      'Compiles Excalidraw diagrams directly into static, accessible SVGs at site build time, integrating seamlessly with Remark and Docusaurus.',
+      'Compiles Excalidraw code blocks into static SVGs during Docusaurus site build.',
   },
   {
-    title: 'Zero Client Bundle',
+    title: 'No Client Runtime',
     description:
-      'RoughJS and the Excalidraw runtime are never shipped to the client browser, keeping pages lightweight and blazing fast.',
-  },
-  {
-    title: 'Zero Layout Shift (CLS)',
-    description:
-      'Inline SVGs are pre-rendered into the HTML with precise viewBox dimensions, preventing page reflows and layout jumps.',
+      'Excalidraw and RoughJS libraries run only at build time without client bundle overhead.',
   },
   {
     title: 'Embedded Fonts',
     description:
-      'Hand-drawn Virgil and Excalifont typefaces are embedded directly into generated SVGs for cross-platform visual fidelity.',
+      'Embeds Virgil and Excalifont glyphs directly into the generated SVGs.',
   },
   {
-    title: 'Dark Mode Integration',
+    title: 'Dark Mode Support',
     description:
-      'Native CSS variable support enables automatic theme switching matching your Docusaurus color mode toggle.',
+      'Adapts stroke and fill colors to Docusaurus theme modes via CSS variables.',
   },
   {
-    title: 'Flexible Syntax',
+    title: 'Inline & External Files',
     description:
-      'Supports both inline JSON diagram definitions and external .excalidraw file imports with automatic relative path resolution.',
+      'Supports both inline JSON diagram definitions and external .excalidraw file imports.',
   },
 ];
 

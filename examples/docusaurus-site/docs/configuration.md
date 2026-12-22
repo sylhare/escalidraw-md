@@ -1,19 +1,14 @@
 # Configuration
 
-To enable Escalidraw in your Docusaurus site, register the remark transformer and Docusaurus theme plugin in `docusaurus.config.ts`.
-
-## Setup in `docusaurus.config.ts`
-
-Add the import and configure both `plugins` and `beforeDefaultRemarkPlugins`:
+Register the plugin and remark transformer in `docusaurus.config.ts`:
 
 ```typescript
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-import { remarkEscalidraw } from 'docusaurus-plugin-escalidraw';
+import { remarkEscalidraw } from '@sylhare/docusaurus-plugin-escalidraw';
 
 const config: Config = {
-  // ... your site configuration
-  plugins: ['docusaurus-plugin-escalidraw'],
+  plugins: ['@sylhare/docusaurus-plugin-escalidraw'],
 
   presets: [
     [
@@ -31,17 +26,7 @@ const config: Config = {
 export default config;
 ```
 
-## How It Works
+## Options
 
-1. **`import { remarkEscalidraw } from 'docusaurus-plugin-escalidraw'`**:
-   Imports the Unified/Remark AST transformer that discovers ````escalidraw and ````excalidraw code blocks and replaces them with inline SVG markup.
-
-2. **`plugins: ['docusaurus-plugin-escalidraw']`**:
-   Registers the client-side stylesheet that supplies `.escalidraw-container` flexbox alignment and CSS theme variables for seamless dark/light mode transitions.
-
-3. **`beforeDefaultRemarkPlugins: [remarkEscalidraw]`**:
-   Ensures Escalidraw processes diagram code blocks before Docusaurus's default code block highlighters (Prism) handle them.
-
-## Next Steps
-
-Now that your site is configured, see [Usage](./usage.md) to learn how to author inline diagrams and import external `.excalidraw` files.
+- **`remarkEscalidraw`**: Transforms `escalidraw` and `excalidraw` code blocks into inline SVGs during Markdown compilation.
+- **`@sylhare/docusaurus-plugin-escalidraw`**: Injects styles for `.escalidraw-container` and binds CSS variables for light/dark mode.

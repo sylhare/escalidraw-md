@@ -1,22 +1,10 @@
-# Usage Guide
+# Usage
 
-Learn how to create diagrams using inline JSON syntax or by importing external `.excalidraw` files.
-
-## Supported Code Fence Languages
-
-Both ````escalidraw and ````excalidraw code fences are automatically processed by `remarkEscalidraw`:
-
-````markdown
-```escalidraw
-{ ... }
-```
-````
+`remarkEscalidraw` processes `escalidraw` and `excalidraw` code blocks.
 
 ## Inline Diagrams
 
-You can define diagram elements directly inside a Markdown code fence using Excalidraw JSON. An inline diagram requires an `elements` array with shapes such as rectangles, ellipses, text, arrows, and lines.
-
-### Example Syntax
+Provide an Excalidraw JSON object with an `elements` array:
 
 ````markdown
 ```escalidraw
@@ -48,9 +36,7 @@ You can define diagram elements directly inside a Markdown code fence using Exca
 ```
 ````
 
-### Live Inline Diagram
-
-The above code produces the following rendered SVG:
+### Rendered SVG
 
 ```escalidraw
 {
@@ -86,22 +72,16 @@ The above code produces the following rendered SVG:
 
 ## External File Imports
 
-For larger or reusable diagrams created in [Excalidraw](https://excalidraw.com), save the `.excalidraw` file in your repository and reference it using the file directive syntax:
+Reference `.excalidraw` files using a `file` property. Paths are relative to the markdown file:
 
 ````markdown
 ```escalidraw
-{"file": "./architecture.excalidraw"}
+{"file": "./diagrams/architecture.excalidraw"}
 ```
 ````
 
-File paths are resolved relative to the Markdown file containing the code block.
-
-### Live File-Imported Diagram
-
-Below is a live diagram rendered by importing `./diagrams/architecture.excalidraw`:
+### Rendered SVG
 
 ```escalidraw
 {"file": "./diagrams/architecture.excalidraw"}
 ```
-
-You can also visit the dedicated [File Import Demonstration](./diagrams/file-import.md) page to see the same diagram imported from the `diagrams/` folder with `{"file": "./architecture.excalidraw"}`.

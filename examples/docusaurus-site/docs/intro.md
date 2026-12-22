@@ -1,20 +1,16 @@
 # Introduction
 
-**Escalidraw Markdown for Docusaurus** (`docusaurus-plugin-escalidraw`) enables you to author and embed rich, hand-drawn Excalidraw diagrams directly within your Markdown and MDX documentation.
+`@sylhare/docusaurus-plugin-escalidraw` renders Excalidraw diagrams as inline SVG elements at build time in Docusaurus
+Markdown and MDX.
 
-## What It Does
+## Features
 
-The plugin integrates seamlessly with Docusaurus and the Unified / Remark ecosystem to compile your diagrams at build time:
+- **Build-time rendering**: Compiles `escalidraw` and `excalidraw` code blocks into SVG during site build.
+- **No client runtime**: Excalidraw and RoughJS libraries run only during build.
+- **Embedded fonts**: Virgil and Excalifont glyphs are embedded directly in generated SVGs.
+- **Theme support**: Adapts diagram colors to Docusaurus light and dark modes via CSS variables.
 
-- **Build-Time SVG Compilation**: Compiles Excalidraw diagrams (supporting both `escalidraw` and `excalidraw` code blocks) directly to static, accessible SVGs during site generation.
-- **Zero-Client Bundle**: The RoughJS rendering engine and Excalidraw runtime are never sent to the client browser, keeping your frontend bundle lightweight.
-- **Zero Layout Shift (CLS)**: Inline SVGs are pre-rendered directly into the generated HTML with exact `viewBox` dimensions, preventing layout reflows and content shifts.
-- **Embedded Fonts**: Hand-drawn typefaces (Virgil and Excalifont) are embedded directly into SVGs, ensuring diagrams look identical across all devices and operating systems without external font dependencies.
-- **Seamless Dark and Light Mode Support**: Responsive CSS variables adapt diagram stroke, fill, and background colors dynamically when users toggle Docusaurus color modes.
-
-## Live Inline Diagram
-
-Here is an inline diagram rendered using an `escalidraw` code fence:
+## Example
 
 ```escalidraw
 {
@@ -47,9 +43,3 @@ Here is an inline diagram rendered using an `escalidraw` code fence:
   ]
 }
 ```
-
-## Next Steps
-
-- Follow the [Installation](./installation.md) guide to add the plugin to your project.
-- Configure remark and plugin settings in [Configuration](./configuration.md).
-- Explore diagram authoring syntax and external file imports in [Usage](./usage.md).
