@@ -7,7 +7,7 @@
   "scripts": {
     "build": "pnpm -r --if-present run build",
     "test": "pnpm -r --if-present run test",
-    "test:e2e": "playwright test",
+    "test:e2e": "playwright test --config tests/e2e/playwright.config.ts",
     "lint": "oxlint",
     "typecheck": "pnpm -r --if-present run typecheck"
   },

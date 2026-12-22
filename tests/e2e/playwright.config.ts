@@ -5,6 +5,9 @@ export default defineConfig({
   use: {
     baseURL: 'http://localhost:3000',
     headless: true,
+    launchOptions: {
+      args: ['--headless=new'],
+    },
   },
   webServer: {
     command: 'pnpm --filter docusaurus-site run serve --port 3000 --no-open',
