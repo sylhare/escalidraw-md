@@ -1,10 +1,11 @@
 # Usage
 
-`remarkEscalidraw` processes `escalidraw` and `excalidraw` code blocks.
+`remarkEscalidraw` processes both inline Excalidraw JSON and external `.excalidraw` file references inside `escalidraw`
+and `excalidraw` code blocks.
 
-## Inline Diagrams
+## 1. Inline JSON Diagram
 
-Provide an Excalidraw JSON object with an `elements` array:
+Define diagram elements directly in Markdown using Excalidraw JSON:
 
 ````markdown
 ```escalidraw
@@ -36,7 +37,7 @@ Provide an Excalidraw JSON object with an `elements` array:
 ```
 ````
 
-### Rendered SVG
+### Rendered Output
 
 ```escalidraw
 {
@@ -70,9 +71,19 @@ Provide an Excalidraw JSON object with an `elements` array:
 }
 ```
 
-## External File Imports
+## 2. External File Import
 
-Reference `.excalidraw` files using a `file` property. Paths are relative to the markdown file:
+Reference an `.excalidraw` file instead of embedding JSON. File paths resolve relative to the current Markdown file.
+
+### Directive Syntax
+
+````markdown
+```escalidraw
+file: ./diagrams/architecture.excalidraw
+```
+````
+
+### JSON Directive Syntax
 
 ````markdown
 ```escalidraw
@@ -80,8 +91,8 @@ Reference `.excalidraw` files using a `file` property. Paths are relative to the
 ```
 ````
 
-### Rendered SVG
+### Rendered Output
 
 ```escalidraw
-{"file": "./diagrams/architecture.excalidraw"}
+file: ./diagrams/architecture.excalidraw
 ```

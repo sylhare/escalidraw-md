@@ -3,5 +3,5 @@
 Diagram imported from `./architecture.excalidraw`:
 
 ```escalidraw
-{"file": "./architecture.excalidraw"}
+file: ./architecture.excalidraw
 ```
