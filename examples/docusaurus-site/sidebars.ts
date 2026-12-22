@@ -10,7 +10,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Guides',
-      items: ['usage', 'diagrams/file-import'],
+      items: ['usage', 'diagrams/file-import', 'diagrams/shapes-and-styles'],
     },
   ],
 };

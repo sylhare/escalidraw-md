@@ -78,4 +78,23 @@ test.describe('Docusaurus Site Escalidraw Integration', () => {
     await expect(container).toBeVisible();
     await expect(svg).toBeVisible();
   });
+
+  test('renders complex diagrams and multiple shapes on /docs/diagrams/shapes-and-styles', async ({ page }) => {
+    await page.goto('./docs/diagrams/shapes-and-styles');
+
+    const containers = page.locator('.escalidraw-container');
+    await expect(containers.first()).toBeVisible();
+
+    const count = await containers.count();
+    expect(count).toBeGreaterThanOrEqual(5);
+
+    // Verify SVGs and paths are rendered inside containers
+    for (let i = 0; i < count; i++) {
+      const container = containers.nth(i);
+      const svg = container.locator('svg');
+      await expect(svg).toBeVisible();
+      await expect(svg).toHaveAttribute('viewBox', /.+/);
+      expect(await svg.locator('path').count()).toBeGreaterThan(0);
+    }
+  });
 });

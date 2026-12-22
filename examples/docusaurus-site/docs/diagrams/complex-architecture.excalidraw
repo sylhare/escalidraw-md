@@ -1,0 +1,142 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "file-client",
+      "type": "rectangle",
+      "x": 40,
+      "y": 90,
+      "width": 130,
+      "height": 60,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "#e7f5ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roundness": { "type": 3 }
+    },
+    {
+      "id": "file-client-txt",
+      "type": "text",
+      "x": 65,
+      "y": 110,
+      "width": 80,
+      "height": 20,
+      "text": "Frontend",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1864ab"
+    },
+    {
+      "id": "file-arrow-1",
+      "type": "arrow",
+      "x": 170,
+      "y": 120,
+      "width": 60,
+      "height": 0,
+      "points": [[0, 0], [60, 0]],
+      "strokeColor": "#495057",
+      "strokeWidth": 2,
+      "endArrowhead": "arrow"
+    },
+    {
+      "id": "file-proxy",
+      "type": "diamond",
+      "x": 230,
+      "y": 70,
+      "width": 120,
+      "height": 100,
+      "strokeColor": "#d9480f",
+      "backgroundColor": "#ffe8cc",
+      "fillStyle": "hachure",
+      "strokeWidth": 2
+    },
+    {
+      "id": "file-proxy-txt",
+      "type": "text",
+      "x": 255,
+      "y": 110,
+      "width": 70,
+      "height": 20,
+      "text": "Reverse\nProxy",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#c92a2a"
+    },
+    {
+      "id": "file-arrow-2",
+      "type": "arrow",
+      "x": 350,
+      "y": 120,
+      "width": 60,
+      "height": 0,
+      "points": [[0, 0], [60, 0]],
+      "strokeColor": "#495057",
+      "strokeWidth": 2,
+      "endArrowhead": "arrow"
+    },
+    {
+      "id": "file-service",
+      "type": "rectangle",
+      "x": 410,
+      "y": 80,
+      "width": 140,
+      "height": 80,
+      "strokeColor": "#2b8a3e",
+      "backgroundColor": "#d3f9d8",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "roundness": { "type": 3 }
+    },
+    {
+      "id": "file-service-txt",
+      "type": "text",
+      "x": 435,
+      "y": 110,
+      "width": 90,
+      "height": 20,
+      "text": "Core API",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "strokeColor": "#2b8a3e"
+    },
+    {
+      "id": "file-arrow-3",
+      "type": "arrow",
+      "x": 550,
+      "y": 120,
+      "width": 60,
+      "height": 0,
+      "points": [[0, 0], [60, 0]],
+      "strokeColor": "#495057",
+      "strokeStyle": "dashed",
+      "strokeWidth": 2,
+      "endArrowhead": "arrow"
+    },
+    {
+      "id": "file-db",
+      "type": "ellipse",
+      "x": 610,
+      "y": 80,
+      "width": 110,
+      "height": 80,
+      "strokeColor": "#7048e8",
+      "backgroundColor": "#eebefa",
+      "fillStyle": "dots",
+      "strokeWidth": 2
+    },
+    {
+      "id": "file-db-txt",
+      "type": "text",
+      "x": 635,
+      "y": 110,
+      "width": 60,
+      "height": 20,
+      "text": "Storage",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "strokeColor": "#5f3dc4"
+    }
+  ]
+}
