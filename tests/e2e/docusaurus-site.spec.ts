@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test.describe('Docusaurus Site Escalidraw Integration', () => {
   test('renders inline diagram on /docs/intro', async ({ page }) => {
-    await page.goto('/docs/intro');
+    await page.goto('./docs/intro');
 
     const container = page.locator('.escalidraw-container');
     await expect(container).toBeVisible();
@@ -17,7 +17,7 @@ test.describe('Docusaurus Site Escalidraw Integration', () => {
   });
 
   test('renders imported file diagram on /docs/diagrams/file-import', async ({ page }) => {
-    await page.goto('/docs/diagrams/file-import');
+    await page.goto('./docs/diagrams/file-import');
 
     const container = page.locator('.escalidraw-container');
     await expect(container).toBeVisible();
@@ -32,7 +32,7 @@ test.describe('Docusaurus Site Escalidraw Integration', () => {
   });
 
   test('toggles dark mode and preserves diagram visibility', async ({ page }) => {
-    await page.goto('/docs/intro');
+    await page.goto('./docs/intro');
 
     const container = page.locator('.escalidraw-container');
     await expect(container).toBeVisible();
@@ -57,7 +57,7 @@ test.describe('Docusaurus Site Escalidraw Integration', () => {
   });
 
   test('preserves file-imported diagram visibility across color mode toggle', async ({ page }) => {
-    await page.goto('/docs/diagrams/file-import');
+    await page.goto('./docs/diagrams/file-import');
 
     const container = page.locator('.escalidraw-container');
     await expect(container).toBeVisible();

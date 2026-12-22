@@ -5,8 +5,8 @@ import { remarkEscalidraw } from '@escalidraw-md/core';
 const config: Config = {
   title: 'Escalidraw Markdown for Docusaurus',
   tagline: 'Compile Excalidraw diagrams to static, accessible SVGs at build time',
-  url: 'https://escalidraw-md.example.com',
-  baseUrl: '/',
+  url: 'https://sylhare.github.io',
+  baseUrl: '/escalidraw-md/',
   onBrokenLinks: 'throw',
   markdown: {
     format: 'detect',
