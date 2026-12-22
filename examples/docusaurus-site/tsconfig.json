@@ -1,0 +1,10 @@
+{
+  "extends": "@docusaurus/tsconfig",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@escalidraw-md/core": ["../../packages/core/src/index.ts"],
+      "docusaurus-plugin-escalidraw": ["../../packages/docusaurus-plugin/src/index.ts"]
+    }
+  }
+}
