@@ -1,0 +1,21 @@
+.escalidraw-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: auto;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: var(--ifm-card-border-radius, 8px);
+  background-color: var(--ifm-card-background-color, #ffffff);
+  box-sizing: border-box;
+}
+
+[data-theme='dark'] .escalidraw-container {
+  background-color: var(--ifm-card-background-color, #1b1b1d);
+}
+
+.escalidraw-container svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
