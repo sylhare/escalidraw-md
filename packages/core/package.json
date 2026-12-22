@@ -1,7 +1,15 @@
 {
-  "name": "@escalidraw-md/core",
+  "name": "@sylhare/escalidraw-core",
   "version": "0.1.0",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sylhare/escalidraw-md.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  },
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",

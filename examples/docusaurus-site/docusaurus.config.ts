@@ -1,6 +1,6 @@
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-import { remarkEscalidraw } from '@escalidraw-md/core';
+import { remarkEscalidraw } from '@sylhare/escalidraw-core';
 
 const config: Config = {
   title: 'Escalidraw Markdown for Docusaurus',
@@ -28,7 +28,7 @@ const config: Config = {
     ],
   ],
 
-  plugins: ['docusaurus-plugin-escalidraw'],
+  plugins: ['@sylhare/docusaurus-plugin-escalidraw'],
 
   themeConfig: {
     navbar: {

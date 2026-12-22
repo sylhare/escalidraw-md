@@ -3,8 +3,8 @@
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-      "@escalidraw-md/core": ["../../packages/core/src/index.ts"],
-      "docusaurus-plugin-escalidraw": ["../../packages/docusaurus-plugin/src/index.ts"]
+      "@sylhare/escalidraw-core": ["../../packages/core/src/index.ts"],
+      "@sylhare/docusaurus-plugin-escalidraw": ["../../packages/docusaurus-plugin/src/index.ts"]
     }
   }
 }

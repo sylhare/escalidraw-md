@@ -6,7 +6,7 @@ import dts from 'vite-plugin-dts';
 export default defineConfig({
   resolve: {
     alias: {
-      '@escalidraw-md/core': resolve(__dirname, '../core/src/index.ts'),
+      '@sylhare/escalidraw-core': resolve(__dirname, '../core/src/index.ts'),
     },
   },
   plugins: [
@@ -33,7 +33,7 @@ export default defineConfig({
     },
     rollupOptions: {
       external: [
-        '@escalidraw-md/core',
+        '@sylhare/escalidraw-core',
         '@docusaurus/core',
         '@docusaurus/types',
         /^node:.*/,

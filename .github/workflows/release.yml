@@ -30,6 +30,7 @@ jobs:
         with:
           node-version: 22
           registry-url: 'https://npm.pkg.github.com'
+          scope: '@sylhare'
           cache: 'pnpm'
 
       - name: Install dependencies
@@ -39,8 +40,6 @@ jobs:
         run: pnpm run build
 
       - name: Publish to GitHub Packages
-        run: |
-          npm config set @${{ github.repository_owner }}:registry https://npm.pkg.github.com
-          pnpm -r publish --no-git-checks
+        run: pnpm -r publish --no-git-checks
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

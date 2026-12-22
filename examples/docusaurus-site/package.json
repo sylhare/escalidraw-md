@@ -11,10 +11,10 @@
   "dependencies": {
     "@docusaurus/core": "^3.7.0",
     "@docusaurus/preset-classic": "^3.7.0",
-    "@escalidraw-md/core": "workspace:*",
+    "@sylhare/escalidraw-core": "workspace:*",
     "@mdx-js/react": "^3.1.0",
     "clsx": "^2.1.1",
-    "docusaurus-plugin-escalidraw": "workspace:*",
+    "@sylhare/docusaurus-plugin-escalidraw": "workspace:*",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },

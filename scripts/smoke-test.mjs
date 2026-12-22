@@ -19,7 +19,7 @@ try {
     stdio: 'inherit',
   });
 
-  console.log('Packing @escalidraw-md/core...');
+  console.log('Packing @sylhare/escalidraw-core...');
   const packOutput = execSync('pnpm pack', {
     cwd: coreDir,
     encoding: 'utf-8',
@@ -72,7 +72,7 @@ try {
 
   const verifyScript = `
 import assert from 'node:assert';
-import { remarkEscalidraw, renderSvg } from '@escalidraw-md/core';
+import { remarkEscalidraw, renderSvg } from '@sylhare/escalidraw-core';
 
 assert.strictEqual(
   typeof remarkEscalidraw,

@@ -27,7 +27,7 @@ export {
   type EscalidrawElement,
   type EscalidrawOptions,
   type FileResolverOptions,
-} from '@escalidraw-md/core';
+} from '@sylhare/escalidraw-core';
 
 export * from './plugin.js';
-export * from '@escalidraw-md/core';
+export * from '@sylhare/escalidraw-core';
